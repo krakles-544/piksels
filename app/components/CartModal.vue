@@ -24,7 +24,12 @@
           <img :src="item.image" :alt="item.title" class="w-16 h-16 object-cover rounded-lg" />
           <div class="flex-1">
             <p class="font-semibold">{{ item.title }}</p>
-            <p class="text-brand font-bold">{{ formatKES(item.price) }}</p>
+            <p class="text-sm text-dark-muted">
+              {{ formatKES(item.price) }} × {{ item.quantity }}
+            </p>
+            <p class="text-brand font-bold">
+              {{ formatKES(item.price * item.quantity) }}
+            </p>
           </div>
           <button
             class="text-red-500 hover:text-red-700"
@@ -55,7 +60,7 @@
 
           <!-- WhatsApp -->
           <a
-            :href="`https://wa.me/${contactNumber.replace(/[^0-9]/g, '')}?text=Hi%2C%20I%27m%20interested%20in%20the%20mirrors%20in%20my%20cart.`"
+            :href="`https://wa.me/${contactNumber.replace(/[^0-9]/g, '')}?text=Hi%2C%20I%27m%20interested%20in%20the%20items%20in%20my%20cart.`"
             target="_blank"
             class="flex-1 bg-green-600 text-white font-semibold py-2 rounded-lg text-center hover:bg-green-700 transition"
           >
@@ -73,7 +78,7 @@ import { computed } from 'vue'
 // Props
 const props = defineProps<{
   isOpen: boolean
-  cartItems: { id: number; title: string; image: string; price: number }[]
+  cartItems: { id: number; title: string; image: string; price: number; quantity: number }[]
   contactNumber: string
 }>()
 
@@ -84,8 +89,8 @@ defineEmits(['close', 'remove-item'])
 const formatKES = (amount: number) =>
   new Intl.NumberFormat('en-KE', { style: 'currency', currency: 'KES' }).format(amount)
 
-// Total Price
+// Total Price (including quantity)
 const total = computed(() =>
-  props.cartItems.reduce((sum, item) => sum + item.price, 0)
+  props.cartItems.reduce((sum, item) => sum + item.price * item.quantity, 0)
 )
 </script>

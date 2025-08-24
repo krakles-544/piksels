@@ -5,17 +5,17 @@
         <i class="mdi mdi-close text-2xl"></i>
       </button>
 
-      <!-- Mirror Image -->
+      <!-- Product Image -->
       <img
-        :src="mirror.image"
-        :alt="mirror.title"
+        :src="product.image"
+        :alt="product.title"
         class="w-full max-h-[70vh] object-contain rounded-xl"
       />
 
-      <!-- Mirror Info -->
+      <!-- Product Info -->
       <div class="mt-4">
-        <h2 class="text-xl font-bold text-dark-text">{{ mirror.title }}</h2>
-        <p class="text-brand text-lg font-semibold mt-2">{{ formatKES(mirror.price) }}</p>
+        <h2 class="text-xl font-bold text-dark-text">{{ product.title }}</h2>
+        <p class="text-brand text-lg font-semibold mt-2">{{ formatKES(product.price) }}</p>
 
         <!-- Contact Buttons -->
         <div class="flex gap-4 mt-4">
@@ -39,7 +39,7 @@
 </template>
 
 <script setup lang="ts">
-defineProps<{ mirror: { id: number; title: string; image: string; price: number } }>()
+defineProps<{ product: { id: number; title: string; image: string; price: number } }>()
 
 // currency formatting
 const formatKES = (amount: number) =>

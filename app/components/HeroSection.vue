@@ -1,7 +1,7 @@
 <template>
   <section
     class="relative bg-cover bg-center h-[600px] flex items-center"
-    style="background-image: url('/images/image1.jpg')"
+    style="background-image: url('/images/image37.jpg')"
   >
     <!-- Overlay for readability -->
     <div class="absolute inset-0 bg-black/40"></div>
@@ -13,13 +13,14 @@
           <span ref="typed"></span>
         </h1>
         <p class="mt-4 text-lg max-w-xl">
-          Discover a curated collection of mirrors that blend design and function — perfect for every room in your home.
+          From stylish mirrors to cozy sofas and elegant tables, we deliver quality décor you can trust, right to your doorstep.
+          Discover a curated collection that blends design and function — perfect for every room in your home.
         </p>
 
         <!-- Call to actions -->
         <div class="mt-6 flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
           <button
-            @click="scrollToGallery"
+            @click="scrollToCategory"
             class="bg-brand text-dark-bg font-semibold py-3 px-6 rounded-xl shadow hover:bg-brand-dark transition"
           >
             Shop Now
@@ -40,8 +41,8 @@ onMounted(() => {
     if (typed.value) {
         new Typed(typed.value, {
             strings: [
-                'Transform Your Space With Elegant Mirrors',
-                'Elevate Your Home Decor',
+                'Beautiful Interiors, Made Simple',
+                'Elevate Your Living Space',
                 'Shop Our Exclusive Collection'
             ],
             typeSpeed: 100,
@@ -50,10 +51,10 @@ onMounted(() => {
         })
     }
 })
-function scrollToGallery() {
-  const gallery = document.getElementById('mirror-gallery')
-  if (gallery) {
-    gallery.scrollIntoView({ behavior: 'smooth' })
+function scrollToCategory() {
+  const section = document.getElementById('shop-by-category')
+  if (section) {
+    section.scrollIntoView({ behavior: 'smooth' })
   }
 }
 </script>

@@ -8,7 +8,7 @@
         <i class="mdi mdi-truck-fast text-4xl text-brand mb-3"></i>
         <h3 class="font-semibold">Fast Delivery</h3>
         <p class="text-dark-muted text-sm">We proudly deliver orders to every corner of Kenya. Our reliable delivery partners
-            ensure that your mirrors arrive in perfect condition, right at your doorstep.
+            ensure that your product arrives in perfect condition, right at your doorstep.
         </p>
       </div>
 
@@ -16,9 +16,9 @@
       <div>
         <i class="mdi mdi-shield-check text-4xl text-brand mb-3"></i>
         <h3 class="font-semibold">Quality Guaranteed</h3>
-        <p class="text-dark-muted text-sm">Each of our mirrors is crafted with premium materials and attention to detail. 
+        <p class="text-dark-muted text-sm">Each of our product is crafted with premium materials and attention to detail. 
             We guarantee top-notch quality that not only elevates your space but also lasts for years to come. 
-            All mirrors are inspected before shipping.</p>
+            All products are inspected before shipping.</p>
       </div>
 
       <!-- Customer Support -->

@@ -4,7 +4,7 @@
       <!-- Logo + About -->
       <div>
         <h2 class="text-xl font-bold text-brand">Piksels</h2>
-        <p class="mt-2 text-sm">Premium mirrors for every space. Reflect elegance in your home.</p>
+        <p class="mt-2 text-sm">Premium collection for every space. Reflect elegance in your home.</p>
       </div>
 
       <!-- Contact -->

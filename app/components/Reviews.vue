@@ -29,8 +29,8 @@
 
 <script setup lang="ts">
 const reviews = [
-  { name: "Karanja Kelvin", comment: "Absolutely love my mirror! High quality and fast delivery." },
-  { name: "Nancy M", comment: "Great craftsmanship. The floor mirror looks amazing in my room." },
+  { name: "Karanja Kelvin", comment: "Absolutely love the lampshade! High quality and design. I noticed fast delivery as well." },
+  { name: "Nancy M", comment: "Great craftsmanship. The coach looks amazing in my room." },
   { name: "Jonah Mwaura", comment: "Beautiful decorative mirror. Adds so much style to my space." }
 ]
 

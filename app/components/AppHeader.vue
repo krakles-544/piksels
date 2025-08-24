@@ -13,6 +13,14 @@
           class="mdi mdi-cart cursor-pointer hover:text-brand"
           @click="$emit('toggle-cart')"
         ></i>
+
+        <!-- Badge -->
+        <span
+          v-if="cartCount > 0"
+          class="absolute -top-0.5 -right-0.75 bg-brand text-dark-bg text-xs font-bold px-1 py-0.4 rounded-full"
+        >
+          {{ cartCount }}
+        </span>
       </div>
     </div>
   </header>
@@ -20,7 +28,8 @@
 
 <script setup lang="ts">
 const emit = defineEmits(['search', 'toggle-cart'])
-
+const cart = useState<any[]>('cart', () => [])
+const cartCount = computed(() => cart.value.reduce((sum, item) => sum + item.quantity, 0))
 function onSearch(query: string) {
   emit('search', query)
 }
